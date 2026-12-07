@@ -1,0 +1,13 @@
+raw/
+Icon*
+.DS_Store
+creatives-out/
+creatives-src/
+vorlagen*.json
+copies.json
+split-*.json
+collage-*.json
+karten-*.json
+img/*-hd.jpg
+meta-bilder/
+roh/

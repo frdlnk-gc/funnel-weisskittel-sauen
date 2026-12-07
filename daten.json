@@ -1,0 +1,126 @@
+{
+ "firma": "Agrarbetrieb Weißkittel",
+ "firma_genitiv": "vom Agrarbetrieb Weißkittel",
+ "stelle": "Mitarbeiter in der Ferkelerzeugung (m/w/d)",
+ "ort": "Hardegsen",
+ "plz": "37181",
+ "branche": "landwirtschaft",
+ "stelle_id": 1532,
+ "farbe_primary": "#0B6234",
+ "farbe_secondary": "#2F8A57",
+ "region_badge": "Hardegsen & Umgebung",
+ "benefit_top": "Unbefristet & Quereinstieg möglich",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Kostenübernahme für berufliche Zertifizierungen",
+  "Hochwertige Arbeitskleidung",
+  "Strukturierte Abläufe",
+  "Flache Hierarchien",
+  "Freundliches Arbeitsklima"
+ ],
+ "aufgaben": [
+  "Du betreust und führst einzelne Arbeitsbereiche in der Ferkelerzeugung selbstständig",
+  "Du erledigst die anfallenden Reinigungs- und Hygienearbeiten",
+  "Du arbeitest eigenverantwortlich und wirkst im täglichen Betriebsablauf mit",
+  "Du erledigst die übertragenen Aufgaben sorgfältig und zuverlässig"
+ ],
+ "anforderung": "Du bist handwerklich geschickt, packst gerne praktisch mit an und bist teamfähig und engagiert. Wünschenswert ist eine Ausbildung zum Tierwirt oder Landwirt – motivierte Quereinsteiger sind aber ebenso willkommen. Grundkenntnisse und gute Kommunikation in der deutschen Sprache setzen wir voraus.",
+ "fachrichtungen_frage": "Was bringst du mit?",
+ "fachrichtungen": [
+  {
+   "label": "Ausbildung Tierwirt oder Landwirt",
+   "icon": "🐖",
+   "qualifikationen": [
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Frisch ausgelernt",
+     "icon": "🌱"
+    },
+    {
+     "label": "Noch in Ausbildung",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Erfahrung in der Tierhaltung",
+   "icon": "🐷",
+   "qualifikationen": [
+    {
+     "label": "Mehrere Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Erste Erfahrung",
+     "icon": "🌱"
+    },
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, Klasse T oder CE",
+   "icon": "🚜"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1993",
+    "label": "gegründet"
+   }
+  ],
+  "text": "Der Agrarbetrieb Weißkittel (Weißkittel Sauen KG) in Hardegsen-Trögen ist auf die Ferkelerzeugung spezialisiert. Im Team zählen Eigeninitiative, handwerkliches Geschick und Zusammenarbeit – mit strukturierten Abläufen, flachen Hierarchien und einem freundlichen Arbeitsklima."
+ },
+ "kunde_tab": "130 Weißkittel Sauen",
+ "quelle": "https://weisskittel-sauen.green-careers.de",
+ "logo": "logo.png",
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Hardegsen (37181)"
+ },
+ "hero_bild": "img/f3-ferkel-gruppe-hero.jpg",
+ "bilder": [
+  "img/f1-team-stall.jpg",
+  "img/f2-mitarbeiterin-ferkel.jpg",
+  "img/f5-ferkel-nah.jpg",
+  "img/f4-ferkel-waermelampe.jpg",
+  "img/f6-ferkel-bucht.jpg"
+ ],
+ "meta_geo": [
+  "Landstraße 16, 37181 Hardegsen"
+ ]
+}
