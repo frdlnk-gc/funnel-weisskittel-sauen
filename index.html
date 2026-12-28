@@ -102,6 +102,11 @@ button{font-family:inherit}
 
 /* Overflow-Guard (Pflicht, Freddy 21.08.): Text darf NIE über den Rand seiner Box hinausgehen */
 h1,h2,h3,h4,p,li,span,a,label,button,.badge,.hero-benefit,.htile,.option,.uf,.karte-label{min-width:0;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+/* Umbruch (Freddy 28.12.2026): Überschriften, Kacheln, Buttons nie mit Trennstrich („Ga-LaBau“), Zeilen ausgewogen */
+h1,h2,h3,h4,h1 span,a,label,button,button span,.badge,.hero-benefit,.uf span,.karte-label,.q-title,.hero-q-title,.hero-kicker{hyphens:manual;-webkit-hyphens:manual}
+h1,h2,h3,.lbl,.hero-q-title,.q-title,.hero-micro{text-wrap:balance}
+.uf span{display:block}
+.nb{white-space:nowrap;hyphens:manual;-webkit-hyphens:manual}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;background:linear-gradient(158deg,color-mix(in srgb,var(--primary) 86%,#0b0f12) 0%,var(--primary) 52%,color-mix(in srgb,var(--primary) 74%,var(--secondary)) 100%);color:var(--on-primary);overflow:hidden}
@@ -1193,5 +1198,38 @@ document.querySelectorAll('.multiCard').forEach(function(card){
 });
 </script>
 <script src="https://assets.green-careers.de/direkt/v1.js" defer data-gc-direkt="v1"></script>
+<script>/* Umbruch-Schutz (Freddy 28.12.2026): „(m/w/d)“ und „GaLaBau“ bleiben zusammen, H1 wird kleiner statt mitten im Wort umzubrechen */
+(function(){
+  var RE=/\(m\/w\/d\)|GaLaBau|z\. B\./;
+  function nb(root){
+    var v=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),k; /* langes „A/B“ darf nach dem Schrägstrich umbrechen */
+    while(k=v.nextNode()){ if(/[a-zäöüß]\/[A-ZÄÖÜ]/.test(k.nodeValue)) k.nodeValue=k.nodeValue.replace(/([a-zäöüß]\/)(?=[A-ZÄÖÜ])/g,'$1\u200b'); }
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),n,l=[];
+    while(n=w.nextNode()){ if(RE.test(n.nodeValue)&&!(n.parentNode.closest&&n.parentNode.closest('.nb,.mwd,script,style'))) l.push(n); }
+    l.forEach(function(t){ var f=document.createDocumentFragment();
+      t.nodeValue.split(/(\(m\/w\/d\)|GaLaBau|z\. B\.)/).forEach(function(p){ if(!p) return;
+        if(RE.test(p)){ var s=document.createElement('span'); s.className='nb'; s.textContent=p; f.appendChild(s); } else f.appendChild(document.createTextNode(p)); });
+      t.parentNode.replaceChild(f,t); });
+  }
+  function fit1(e,min){
+    if(!e.clientWidth) return;
+    e.style.fontSize=''; e.style.hyphens=e.style.webkitHyphens=''; e.style.overflowWrap='normal';
+    var px=parseFloat(getComputedStyle(e).fontSize);
+    while(e.scrollWidth>e.clientWidth&&px>min){ px-=.5; e.style.fontSize=px+'px'; }
+    if(e.scrollWidth>e.clientWidth){ e.style.fontSize=''; e.style.overflowWrap=''; e.style.hyphens=e.style.webkitHyphens='auto'; } /* nur wenn ein einzelnes Wort gar nicht passt: sauber trennen */
+  }
+  var RO=window.ResizeObserver?new ResizeObserver(function(l){ l.forEach(function(x){ var e=x.target,w=e.clientWidth; if(e._w!==w){ e._w=w; fit1(e,e.className==='lbl'?12:9.5); } }); }):null;
+  function watch(e){ if(RO) RO.observe(e); else fit1(e,e.className==='lbl'?12:9.5); }
+  function fit(){
+    var h=document.querySelector('.hero h1'); if(h) fit1(h,19); document.querySelectorAll('h2,h3').forEach(function(e){ fit1(e,16); });
+    document.querySelectorAll('.lbl,.uf span').forEach(function(e){ fit1(e,e.className==='lbl'?12:9.5); });
+  }
+  document.querySelectorAll('h1,h2,h3,p,li,.lbl').forEach(nb); document.querySelectorAll('.lbl,.uf span').forEach(watch); fit();
+  ['heroFach','stelleOptions','fachOptions','qualiOptions'].forEach(function(i){ var b=document.getElementById(i);
+    if(b&&window.MutationObserver) new MutationObserver(function(){ b.querySelectorAll('.lbl').forEach(function(e){ nb(e); watch(e); }); }).observe(b,{childList:true}); });
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener('resize',fit);
+})();
+</script>
 </body>
 </html>
