@@ -24,7 +24,7 @@
   "Du arbeitest eigenverantwortlich und wirkst im täglichen Betriebsablauf mit",
   "Du erledigst die übertragenen Aufgaben sorgfältig und zuverlässig"
  ],
- "anforderung": "Du bist handwerklich geschickt, packst gerne praktisch mit an und bist teamfähig und engagiert. Wünschenswert ist eine Ausbildung zum Tierwirt oder Landwirt – motivierte Quereinsteiger sind aber ebenso willkommen. Grundkenntnisse und gute Kommunikation in der deutschen Sprache setzen wir voraus.",
+ "anforderung": "Du bist handwerklich geschickt, packst gerne praktisch mit an und bist teamfähig und engagiert. Wünschenswert ist eine Ausbildung zum Tierwirt oder Landwirt (m/w/d) – motivierte Quereinsteiger (m/w/d) sind aber ebenso willkommen. Grundkenntnisse und gute Kommunikation in der deutschen Sprache setzen wir voraus.",
  "fachrichtungen_frage": "Was bringst du mit?",
  "fachrichtungen": [
   {
@@ -43,7 +43,8 @@
      "label": "Noch in Ausbildung",
      "icon": "📘"
     }
-   ]
+   ],
+   "anzeige": "Ausbildung Tierwirt oder Landwirt (m/w/d)"
   },
   {
    "label": "Erfahrung in der Tierhaltung",
